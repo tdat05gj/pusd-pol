@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+frontend/build/
+
+# Environment variables
+.env
+.env.local
+.env.production
+frontend/.env
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Hardhat
+cache/
+artifacts/
+
+# Testing
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Vercel
+.vercel
+
+# Electron
+frontend/dist-electron/
+frontend/out/
+frontend/*.exe
+frontend/*.dmg
+frontend/*.pkg
+frontend/*.deb
+frontend/*.rpm
+frontend/*.AppImage
+
+# Capacitor
+frontend/android/
+frontend/ios/
+frontend/.capacitor/
+
